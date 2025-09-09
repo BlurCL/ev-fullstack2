@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <link rel="stylesheet" href="/style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login</title>
+</head>
+<body>
+    
+<!-- Registro de usuario -->
+    <section id="registro">
+        <h2>Registro de Usuario</h2>
+        <form id="formRegistro">
+            <label>Nombre:
+                <input type="text" id="nombre" required>
+            </label>
+            <label>Edad:
+                <input type="number" id="edad" required>
+            </label>
+            <label>Email:
+                <input type="email" id="email" required>
+            </label>
+            <label>Código Promoción:
+                <input type="text" id="codigo">
+            </label>
+            <button type="submit">Registrarse</button>
+        </form>
+        <p id="mensajeRegistro" class="mensaje"></p>
+    </section>
+
+ <script src="/validaciones.js"></script>
+
+
+</body>
+</html>
