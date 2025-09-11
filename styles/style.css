@@ -1,3 +1,6 @@
+
+
+
 body {
     font-family: 'Lato', sans-serif;
     background-color: #FFF5E1 !important;
@@ -8,9 +11,10 @@ body {
 
 header {
     background-color: #8B4513;
-    color: white; 
+    color: white !important; 
     padding: 15px;
-    text-align: center;
+    text-align: center !important;
+    
 }
 
 header .titulo {
@@ -31,10 +35,18 @@ section {
     border-radius: 10px;
     background-color: white;
 }
+h1 {
+font-size: 1.5rem;
+  margin-right: auto;
+  margin-left: auto;
+}
 
 h2 {
     font-family: 'Pacifico', cursive;
     color: #8B4513;
+}
+.nav-link {
+    color: white !important;
 }
 
 .producto {
@@ -87,4 +99,7 @@ button:hover {
 
 .nav-catalogo{
     font-size: small;
+}
+.navbar-nav{
+    justify-content: center !important;
 }
