@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
 
-    <link rel="stylesheet" href="/styles/style.css">
+    <link rel="stylesheet" href="../styles/style.css">
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Login</title>
@@ -25,12 +25,21 @@
             <label>Código Promoción:
                 <input type="text" id="codigo">
             </label>
+            <label>Contraseña:
+                <input type="password" id="contrasena" required>
+            </label>
+            <label>Repita Contraseña:
+                <input type="password" id="contrasena2" required>
+            </label>
+
             <button type="submit">Registrarse</button>
         </form>
         <p id="mensajeRegistro" class="mensaje"></p>
     </section>
+    <p style="margin-top: 1rem;">¿Ya tienes cuenta? <a href="./login.html">Inicia sesión</a></p>
 
- <script src="/validaciones.js"></script>
+<script src="../javaScript/validaciones.js" defer></script>
+
 
 
 </body>
