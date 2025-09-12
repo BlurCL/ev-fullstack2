@@ -2,7 +2,7 @@
 <html lang="en">
 <head>
     <meta charset="UTF-8">
-    <link rel="stylesheet" href="/styles/style.css">
+    <link rel="stylesheet" href="../styles/style.css">
     
    
 <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0-alpha1/dist/css/bootstrap.min.css" rel="stylesheet">
@@ -19,9 +19,11 @@
 
 <header>
   
-  <h1 class="titulo">Catálogo de Productos</h1>
+<h1 class="titulo">
+  <a href="./index.html" class="titulo-link" aria-label="Ir al inicio">Catálogo de Productos</a>
+</h1>
 <nav class="navbar navbar-expand-lg navbar-light ">
-  <!-- menu hamburguesa-->
+ 
   <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuNav" aria-controls="menuNav" aria-expanded="false" aria-label="Toggle navigation">
     <span class="navbar-toggler-icon"></span>
   </button>
@@ -54,7 +56,7 @@
       </li>
     </ul>
   </div>
-  <a class="carro-compras" href="/html/carrito.html" >
+  <a class="carro-compras" href="./carrito.html">
 <button class="btn-carrito btn btn-success">Ver Carrito 🛒</button>
 </a>
 </nav>
@@ -195,9 +197,9 @@
 
 
 
-<script src="carrito.js"></script>
+<script src="../javaScript/carrito.js" defer></script>
+
 
 
 </body>
 </html>
-<script src="/validaciones.js"></script>

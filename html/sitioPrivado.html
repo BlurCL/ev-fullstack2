@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sitio Privado</title>
+  <link rel="stylesheet" href="../styles/style.css" />
+</head>
+<body>
+
+  <main class="privado-grid">
+    <section id="saludoBox">
+      <h2 id="saludo" class="h1-login">Hola</h2>
+
+      <p><strong>Correo:</strong> <span id="correo">—</span></p>
+
+      <div id="extra">
+        <p><strong>Edad:</strong> <span id="edad">—</span></p>
+        <p><strong>Código promoción:</strong> <span id="codigo">—</span></p>
+      </div>
+
+      <div style="margin-top: 14px; display:flex; gap:10px; flex-wrap:wrap;">
+        <a class="btn" href="./index.html">Ir al inicio</a>
+        <button id="logout" class="btn">Cerrar sesión</button>
+      </div>
+
+      <p id="mensaje" class="mensaje"></p>
+    </section>
+
+    <section class="privado-media">
+      <div class="gif-embed">
+        <img src="../img/poo.gif" alt="GIF" loading="lazy">
+      </div>
+    </section>
+  </main>
+
+  <script src="../javaScript/session.js" defer></script>
+  <script src="../javaScript/privado.js" defer></script>
+</body>
+</html>
